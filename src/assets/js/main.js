@@ -5,18 +5,32 @@
     const header = document.getElementById("site-header");
     if (!header) return;
 
-    const setHeight = () =>
-      document.documentElement.style.setProperty(
-        "--header-h",
-        header.offsetHeight + "px"
-      );
+    let heightRaf = 0;
+    const setHeight = () => {
+      if (heightRaf) return;
+      heightRaf = requestAnimationFrame(() => {
+        heightRaf = 0;
+        document.documentElement.style.setProperty(
+          "--header-h",
+          header.offsetHeight + "px"
+        );
+      });
+    };
+
     setHeight();
     window.addEventListener("resize", setHeight, { passive: true });
     if ("ResizeObserver" in window) {
       new ResizeObserver(setHeight).observe(header);
     }
 
-    const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
+    let scrollRaf = 0;
+    const onScroll = () => {
+      if (scrollRaf) return;
+      scrollRaf = requestAnimationFrame(() => {
+        scrollRaf = 0;
+        header.classList.toggle("scrolled", window.scrollY > 8);
+      });
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   }
@@ -93,16 +107,22 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.08, rootMargin: "0px 0px 10% 0px" }
     );
 
     els.forEach((el) => observer.observe(el));
   }
 
-  document.addEventListener("DOMContentLoaded", () => {
+  const boot = () => {
     initHeader();
     initMenu();
     initFaq();
     initReveal();
-  });
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot, { once: true });
+  } else {
+    boot();
+  }
 })();

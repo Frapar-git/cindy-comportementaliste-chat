@@ -2,7 +2,7 @@
   {
     "program": "Formation initiale",
     "title": "Intervenant en Comportement Félin (ICF)",
-    "logo": "/assets/educhateur.png",
+    "logo": "/assets/educhateur.webp",
     "logoAlt": "Logo Educhateur",
     "org": "Educhateur - 2026",
     "items": [
@@ -16,7 +16,7 @@
   {
     "program": "Formation initiale",
     "title": "Comportementaliste spécialiste du chat",
-    "logo": "/assets/animautopia.png",
+    "logo": "/assets/animautopia.webp",
     "logoAlt": "Logo Animautopia",
     "org": "Animautopia - 2024",
     "items": [
@@ -30,7 +30,7 @@
   {
     "program": "Formation initiale",
     "title": "ACACED",
-    "logo": "/assets/vox_animae.png",
+    "logo": "/assets/vox_animae.webp",
     "logoAlt": "Logo VOX Animae",
     "org": "VOX Animae - 2024",
     "items": [
@@ -41,7 +41,7 @@
   {
     "program": "Masterclass",
     "title": "Chat va bien, merci !",
-    "logo": "/assets/animautopia.png",
+    "logo": "/assets/animautopia.webp",
     "logoAlt": "Logo Animautopia",
     "org": "Animautopia - 2023",
     "items": [
@@ -53,7 +53,7 @@
   {
     "program": "Masterclass",
     "title": "Mon chat m'attaque",
-    "logo": "/assets/parlons_chat.png",
+    "logo": "/assets/parlons_chat.webp",
     "logoAlt": "Logo Les ateliers parlons chat",
     "org": "Les ateliers parlons chat - 2024",
     "items": [
@@ -65,7 +65,7 @@
   {
     "program": "Masterclass",
     "title": "Adopter un chaton",
-    "logo": "/assets/parlons_chat.png",
+    "logo": "/assets/parlons_chat.webp",
     "logoAlt": "Logo Les ateliers parlons chat",
     "org": "Les ateliers parlons chat - 2024",
     "items": [
@@ -82,7 +82,7 @@
   {
     "program": "Masterclass",
     "title": "Concilier bien-être et alimentation du chat",
-    "logo": "/assets/parlons_chat.png",
+    "logo": "/assets/parlons_chat.webp",
     "logoAlt": "Logo Les ateliers parlons chat",
     "org": "Les ateliers parlons chat - 2024",
     "items": [
@@ -95,7 +95,7 @@
   {
     "program": "Masterclass",
     "title": "Avoir un chat sans dégâts",
-    "logo": "/assets/educhateur.png",
+    "logo": "/assets/educhateur.webp",
     "logoAlt": "Logo Educhateur",
     "org": "Educhateur - 2024",
     "items": [
@@ -107,7 +107,7 @@
   {
     "program": "Masterclass",
     "title": "Pourquoi mon chat fait ça ?",
-    "logo": "/assets/educhateur.png",
+    "logo": "/assets/educhateur.webp",
     "logoAlt": "Logo Educhateur",
     "org": "Educhateur - 2024",
     "items": [
@@ -122,7 +122,7 @@
   {
     "program": "Masterclass",
     "title": "Que faire pour que mon chat m'écoute ?",
-    "logo": "/assets/educhateur.png",
+    "logo": "/assets/educhateur.webp",
     "logoAlt": "Logo Educhateur",
     "org": "Educhateur - 2024",
     "items": [
@@ -137,7 +137,7 @@
   {
     "program": "Masterclass",
     "title": "Comment éviter les agressions chez le chat ?",
-    "logo": "/assets/educhateur.png",
+    "logo": "/assets/educhateur.webp",
     "logoAlt": "Logo Educhateur",
     "org": "Educhateur - 2024",
     "items": [

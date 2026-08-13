@@ -5,7 +5,8 @@
   "private": true,
   "scripts": {
     "start": "eleventy --serve",
-    "build": "eleventy"
+    "build": "eleventy",
+    "optimize:images": "py -3 scripts/optimize_images.py"
   },
   "license": "MIT",
   "devDependencies": {

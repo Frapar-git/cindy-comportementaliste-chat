@@ -6,7 +6,7 @@
     "price": "130 €",
     "priceNote": "Tarif unique, présentiel ou visio",
     "duration": "1h30",
-    "image": "/assets/work.png",
+    "image": "/assets/work.webp",
     "imageAlt": "Chat au travail",
     "summary": "Éliminations hors bac, conduites agressives, miaulements insistants… Quelle que soit votre problématique, je vous accompagne durant un entretien de 1h30 pour en comprendre les causes et vous proposer des solutions adaptées.",
     "includes": [
@@ -24,7 +24,7 @@
     "price": "80 €",
     "priceNote": "Tarif unique, présentiel ou visio",
     "duration": "1h",
-    "image": "/assets/cat-hand-3.png",
+    "image": "/assets/cat-hand-3.webp",
     "imageAlt": "Chat qui joue avec une main",
     "summary": "Vous êtes sur le point d'adopter un chat ou vous prévoyez un changement important au sein de votre foyer ? Déménagement, arrivée d'un bébé, d'un autre animal ou de toute autre nouveauté : ces changements ne sont pas anodins pour votre chat. Je vous accompagne pour les préparer et mettre en place des recommandations adaptées à votre situation.",
     "includes": [
@@ -40,7 +40,7 @@
     "price": "Sur devis",
     "priceNote": "Visites à domicile",
     "duration": "1 passage / jour",
-    "image": "/assets/photo-04.png",
+    "image": "/assets/photo-04.webp",
     "imageAlt": "Chat dans un café",
     "summary": "Confier son chat à une autre personne n'est jamais anodin. Formée au comportement félin, j'adapte chacune de mes visites à son rythme, à ses besoins et à sa personnalité afin qu'il vive votre absence dans les meilleures conditions possibles.",
     "includes": [

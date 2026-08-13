@@ -13,15 +13,22 @@
   <meta property="og:title" content="{{ title or site.name }}">
   <meta property="og:description" content="{{ description or site.description }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta property="og:image" content="{{ site.url }}/assets/main.png">
+  <meta property="og:image" content="{{ site.url }}/assets/main.webp">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="/assets/logo-cindy.png" type="image/png">
+  <link rel="icon" href="/assets/logo-cindy-icon.png" type="image/png">
   <meta name="theme-color" content="#a85a3c">
 
+  {% if page.url == "/" %}
+  <link rel="preload" as="image" imagesrcset="/assets/approach-sm.webp 720w, /assets/approach.webp 900w" imagesizes="(max-width: 900px) 92vw, 420px" fetchpriority="high">
+  {% endif %}
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-600-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/nunito-sans-latin-400-normal.woff2" crossorigin>
+
   <link rel="stylesheet" href="/assets/css/fonts.css">
-  <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20260803e">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20260813b">
+  <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css"></noscript>
   <script src="/assets/js/main.js" defer></script>
 
   <script type="application/ld+json">
@@ -29,7 +36,7 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "{{ site.name }}",
-    "image": "{{ site.url }}/assets/logo-cindy.png",
+    "image": "{{ site.url }}/assets/logo-cindy.webp",
     "description": "{{ site.description }}",
     "url": "{{ site.url }}",
     "email": "{{ site.email }}",

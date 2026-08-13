@@ -16,7 +16,7 @@ mainClass: formation-main
 <section class="band band-tight-top">
   <div class="container formation-hero">
     <figure class="formation-hero-media reveal">
-      <img src="/assets/cat-laptop.png" alt="Chat installé devant un ordinateur portable">
+      <img src="/assets/cat-laptop.webp" alt="Chat installé devant un ordinateur portable" width="900" height="900" loading="lazy" decoding="async">
     </figure>
     <div class="formation-hero-text reveal">
       <p>Être comportementaliste, c'est s'appuyer sur des&nbsp;bases&nbsp;solides tout en continuant à apprendre.</p>
@@ -32,7 +32,7 @@ mainClass: formation-main
       {% for f in formations %}{% if f.program == "Formation initiale" %}
       <article class="formation-card reveal">
         <div class="formation-card-head">
-          <img src="{{ f.logo }}" alt="{{ f.logoAlt }}" class="formation-card-logo">
+          <img src="{{ f.logo }}" alt="{{ f.logoAlt }}" class="formation-card-logo" width="160" height="80" loading="lazy" decoding="async">
           <span class="formation-card-program">{{ f.program }}</span>
         </div>
         <h3 class="formation-card-title">{{ f.title }}</h3>
@@ -56,7 +56,7 @@ mainClass: formation-main
       {% for f in formations %}{% if f.program == "Masterclass" %}
       <article class="formation-card reveal">
         <div class="formation-card-head">
-          <img src="{{ f.logo }}" alt="{{ f.logoAlt }}" class="formation-card-logo">
+          <img src="{{ f.logo }}" alt="{{ f.logoAlt }}" class="formation-card-logo" width="160" height="80" loading="lazy" decoding="async">
           <span class="formation-card-program">{{ f.program }}</span>
         </div>
         <h3 class="formation-card-title">{{ f.title }}</h3>
