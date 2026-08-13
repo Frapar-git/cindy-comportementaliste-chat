@@ -92,6 +92,7 @@ a:hover {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -547,17 +548,20 @@ body.nav-open {
   padding: 0.5rem;
 }
 
-.usp-icon {
+.usp-icon,
+i.usp-icon.fa-solid {
   font-size: 1.6rem;
   color: var(--brand);
   background-color: var(--sand);
   width: 58px;
   height: 58px;
+  --fa-width: 58px;
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 0.8rem;
+  box-sizing: border-box;
 }
 
 .usp-title {
@@ -618,17 +622,20 @@ body.nav-open {
   display: block;
 }
 
-.problem-card i {
+.problem-card i,
+.problem-card i.fa-solid {
   color: var(--brand);
   font-size: 1.2rem;
   flex-shrink: 0;
   width: 42px;
   height: 42px;
+  --fa-width: 42px;
   background-color: var(--sand);
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  box-sizing: border-box;
 }
 
 /* ===========================================================================
@@ -1390,6 +1397,12 @@ a.map-card .map-card-caption i {
   color: var(--white);
   flex-shrink: 0;
   font-size: 0.95rem;
+}
+
+.catsitting-card-icon .fa-solid,
+.catsitting-card-icon .fa-regular {
+  width: 1em;
+  --fa-width: 1em;
 }
 
 .catsitting-card .check-list {
